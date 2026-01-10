@@ -17,32 +17,33 @@ The system detects faces, crops them, trains a model, and finally predicts the i
 ---
 🏗 How the Training Works
 
-Load each image from your training_data/<person_name> folder.
+1. Load each image from your training_data/<person_name> folder.
 
-Convert to grayscale.
+2.Convert to grayscale.
 
-Detect face using haarcascade_frontalface_default.xml.
+3. Detect face using haarcascade_frontalface_default.xml.
 
-Crop the face and show it on the screen.
+4. Crop the face and show it on the screen.
 
-Press
+5. Press
 
 Y → accept the face (used for training)
 
 N → reject the face
 
-Convert the face to 50 × 50 pixels and flatten it.
+6. Convert the face to 50 × 50 pixels and flatten it.
 
-Store in data[] and target[].
+7.Store in data[] and target[].
 
-Train a KNN model:
+8. Train a KNN model:
 
 model = KNeighborsClassifier(n_neighbors=5)
 
 
-Save the model:
+9. Save the model:
 
 joblib.dump(model, "model.sav")
+
 
 🧪 How Testing Works
 
@@ -62,23 +63,3 @@ Display:
 bounding box
 
 predicted name
-
-▶ Running the Project
-1️⃣ Train the Model
-python train.py
-
-
-During training:
-
-Press Y → accept face
-
-Press N → skip face
-
-2️⃣ Test the Model
-python test.py
-
-
-👤 Author
-
-Geethmila Jayasooriya
-GitHub: https://github.com/Geethmilajayasooriya
